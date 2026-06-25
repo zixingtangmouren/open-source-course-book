@@ -1,0 +1,53 @@
+# 5 大部分定义
+parts:
+  - id: 01-quick-start        # 第一部分：快速上手
+    name: 快速上手
+    purpose: 让读者 10 分钟内跑通最小示例
+  - id: 02-usage-guide        # 第二部分：使用指南
+    name: 使用指南
+    purpose: 系统讲解日常使用
+  - id: 03-architecture       # 第三部分：架构解析
+    name: 架构解析
+    purpose: 理解项目整体结构与设计
+  - id: 04-core-flows         # 第四部分：核心流程
+    name: 核心流程
+    purpose: 深入关键路径的内部实现
+  - id: 05-contributing       # 第五部分：开发贡献
+    name: 开发贡献
+    purpose: 帮助读者成为贡献者
+
+# 三档深度的章节配置
+depths:
+  quick:       # 3-5 篇
+    total_chapters: 3-5
+    core_flows_count: 1
+    contributing_scope: environment_only
+  standard:    # 8-12 篇（默认）
+    total_chapters: 8-12
+    core_flows_count: 2-3
+    contributing_scope: environment_plus_workflow
+  deep:        # 15+ 篇
+    total_chapters: 15+
+    core_flows_count: 4-5
+    contributing_scope: full_with_adr
+
+# 每部分每档深度下的章节清单（用占位符标识，阶段 2 用项目信号填充）
+chapters:
+  quick:
+    01-quick-start: [installation, hello_world]
+    02-usage-guide: [common_api]
+    03-architecture: [module_overview]
+    04-core-flows: [one_flow]
+    05-contributing: [setup_env]
+  standard:
+    01-quick-start: [installation, hello_world, verify]
+    02-usage-guide: [installation_full, common_api, configuration, troubleshooting]
+    03-architecture: [module_overview, key_abstractions, data_flow]
+    04-core-flows: [flow_1, flow_2, flow_3]
+    05-contributing: [setup_env, dev_workflow, common_tasks]
+  deep:
+    01-quick-start: [installation, hello_world, verify, next_steps]
+    02-usage-guide: [installation_full, common_api, advanced_api, configuration, troubleshooting, faq]
+    03-architecture: [module_overview, key_abstractions, data_flow, design_decisions, cross_cutting]
+    04-core-flows: [flow_1, flow_2, flow_3, flow_4, flow_5]
+    05-contributing: [setup_env, dev_workflow, common_tasks, test_system, adr]
